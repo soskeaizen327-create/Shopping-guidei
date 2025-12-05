@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Guide</title>
+  <style>
+    :root {
+      --bg: #f4f4f4;
+      --card: #ffffff;
+      --muted: #666;
+      --accent: #111827;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: #111;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    header {
+      background: linear-gradient(90deg,#0f172a,#111827);
+      color: #fff;
+      padding: 36px 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.5px; }
+    header p { margin: 0; color: #cbd5e1; }
+
+    nav {
+      display:flex;
+      justify-content:center;
+      gap: 12px;
+      padding: 12px 20px;
+      background: #0b1220;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: #e6eef8;
+      padding: 8px 14px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      background: rgba(255,255,255,0.03);
+    }
+    .container {
+      max-width: 1000px;
+      margin: 28px auto;
+      padding: 0 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      padding: 18px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(15,23,42,0.06);
+    }
+    .section-title {
+      font-size: 20px;
+      margin: 0 0 12px;
+      display:flex;
+      align-items:center;
+      gap:8px;
+    }
+    .section-sub { color: var(--muted); margin-bottom: 12px; }
+
+    ul.tips { margin: 0; padding-left: 18px; color: var(--muted); }
+    footer {
+      text-align:center;
+      padding: 20px;
+      color:#cbd5e1;
+      background: linear-gradient(90deg,#0b1220,#0f172a);
+      margin-top: 36px;
+    }
+
+    /* Responsive hero */
+    .hero {
+      display:flex;
+      gap:20px;
+      align-items:center;
+      justify-content:center;
+      flex-wrap:wrap;
+      padding: 22px 0 10px;
+    }
+    .hero .tag {
+      background: rgba(255,255,255,0.06);
+      padding: 8px 12px;
+      border-radius: 999px;
+      color: #dbeafe;
+      font-weight:600;
+      font-size:13px;
+    }
+
+    @media (max-width:600px) {
+      header h1 { font-size:22px; }
+      nav { gap:8px; padding:10px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Shopping Guide</h1>
+    <p>Your smart companion for buying the right products</p>
+    <div class="hero">
+      <div class="tag">Electronics</div>
+      <div class="tag">Fashion</div>
+      <div class="tag">Home</div>
+      <div class="tag">Deals</div>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#categories">Categories</a>
+    <a href="#tips">Tips</a>
+    <a href="#best">Best Picks</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <div class="container">
+    <section id="categories" class="card" style="margin-bottom:18px;">
+      <div class="section-title">Shopping Categories</div>
+      <p class="section-sub">Browse popular categories to discover curated advice and top picks.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Electronics</h3>
+          <p class="section-sub">Mobile phones, laptops, headphones, gaming accessories and more.</p>
+          <p>How to choose: check battery, display, performance (SoC), and after-sales service.</p>
+        </div>
+        <div class="card">
+          <h3>Fashion</h3>
+          <p class="section-sub">Clothing, footwear, accessories, seasonal trends.</p>
+          <p>How to choose: measure size charts, read materials, check return policy.</p>
+        </div>
+        <div class="card">
+          <h3>Home & Kitchen</h3>
+          <p class="section-sub">Appliances, furniture, cookware, home décor.</p>
+          <p>How to choose: compare energy ratings, warranty, and customer reviews.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tips" class="card" style="margin-bottom:18px;">
+      <div class="section-title">Smart Shopping Tips</div>
+      <p class="section-sub">Short, practical tips to save money and avoid buyer's remorse.</p>
+      <ul class="tips">
+        <li>Compare prices across sites before buying.</li>
+        <li>Check verified reviews and look for recent feedback.</li>
+        <li>Prefer trusted sellers and check seller ratings.</li>
+        <li>Look for warranty, return policy, and delivery time.</li>
+        <li>Wait for seasonal sales (Flipkart/Amazon Big Billion Days, festive sales).</li>
+      </ul>
+    </section>
+
+    <section id="best" class="card" style="margin-bottom:18px;">
+      <div class="section-title">Best Picks of the Month</div>
+      <div class="grid">
+        <div class="card">
+          <h4>Top Budget Phones</h4>
+          <p class="section-sub">Realme, Redmi, Samsung M-Series, Motorola G-Series.</p>
+          <p>Good balance of performance and price for everyday use.</p>
+        </div>
+        <div class="card">
+          <h4>Best Headphones</h4>
+          <p class="section-sub">boAt, Sony, JBL, Boult, Sennheiser.</p>
+          <p>Pick based on use: commuting, gaming, or studio monitoring.</p>
+        </div>
+        <div class="card">
+          <h4>Home Essentials</h4>
+          <p class="section-sub">Air fryer, mixer grinder, water purifier, LED bulbs.</p>
+          <p>Energy-efficient models save long-term costs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="card">
+      <div class="section-title">About this Guide</div>
+      <p class="section-sub">A compact guide to help everyday shoppers make smarter choices.</p>
+      <p>Built with a lightweight, mobile-first design so you can browse on any device. To publish this site, upload the HTML file to a free host like Netlify Drop (<strong>https://app.netlify.com/drop</strong>).</p>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2025 Shopping Guide</p>
+  </footer>
+</body>
+</html>
